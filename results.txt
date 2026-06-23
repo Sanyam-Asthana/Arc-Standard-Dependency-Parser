@@ -1,0 +1,27 @@
+original: 75.12%
+
+
+LR = 0.001, epochs = 5
+dim = 100, second layer = 200: 74.38%
+dim = 100, second layer = 500: 76.92%
+dim = 100, second layer = 600: 80.47%
+dim = 100, second layer = 700: 80.56%
+dim = 120, second layer = 720: 81.47%
+
+LR = 0.0001, gradient clipping, epochs = 15
+dim = 120, second layer = 720: 83.27%
+
+Same as above, early-stop epochs, max epochs = 50
+dim = 125, second layer = 725: 83.71%
+
+Same as above, 3 patience epochs, max epochs = 50
+dim = 125, second layer = 725: 83.78%
+
+GloVe-100, 5 patience epochs, max epochs = 50
+dim = 120 (tags and labels), second layer = 720: 84.43%
+
+GloVe-50, 5 patience epochs, dropout = 0.5, max epochs = 50
+dim = 50 (tags and labels), second layer = 500: 84.79%
+
+GloVe-50, 5 patience epochs, dropout = 0.2, max epochs = 60
+dim = 50 (tags and labels), second layer = 600: 85.57%
